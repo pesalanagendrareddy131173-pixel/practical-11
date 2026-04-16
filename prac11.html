@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Website</title>
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+  </style>
+</head>
+
+<body class="bg-gray-200">
+
+<!-- Navbar -->
+<nav class="bg-gray-800 text-white fixed w-full top-0 z-50">
+  <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+    
+    <h1 class="text-2xl font-semibold">GFG</h1>
+
+    <div class="hidden md:flex space-x-10 text-lg">
+      <a href="#home" class="hover:text-gray-300">Home</a>
+      <a href="#about" class="hover:text-gray-300">About</a>
+      <a href="#services" class="hover:text-gray-300">Services</a>
+      <a href="#contact" class="hover:text-gray-300">Contact</a>
+    </div>
+
+    <button id="menu-btn" class="md:hidden text-2xl">☰</button>
+  </div>
+
+  <!-- Mobile Menu -->
+  <div id="menu" class="hidden md:hidden px-6 pb-4">
+    <a href="#home" class="block py-2">Home</a>
+    <a href="#about" class="block py-2">About</a>
+    <a href="#services" class="block py-2">Services</a>
+    <a href="#contact" class="block py-2">Contact</a>
+  </div>
+</nav>
+
+<!-- HOME -->
+<section id="home" class="pt-28 pb-20 text-center">
+  <h2 class="text-4xl font-bold mb-4">Welcome to Our Website!</h2>
+  <p class="text-lg text-gray-700 mb-6">
+    Discover high-quality courses designed to boost your skills and shape your future.
+  </p>
+  <button class="bg-gray-800 text-white px-6 py-3 rounded-md hover:bg-gray-900">
+    Explore Courses
+  </button>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="bg-white py-20 text-center">
+  <h2 class="text-3xl font-bold mb-4">About Us</h2>
+  <p class="max-w-2xl mx-auto text-gray-600">
+    We are dedicated to providing top-quality education and resources to help students 
+    achieve their career goals. Our platform focuses on practical learning and real-world skills.
+  </p>
+</section>
+
+<!-- SERVICES -->
+<section id="services" class="py-20 text-center">
+  <h2 class="text-3xl font-bold mb-10">Our Services</h2>
+
+  <div class="max-w-5xl mx-auto grid md:grid-cols-3 gap-6 px-4">
+    
+    <div class="bg-white p-6 rounded-lg shadow">
+      <h3 class="text-xl font-semibold mb-2">Web Development</h3>
+      <p class="text-gray-600">Learn to build modern and responsive websites.</p>
+    </div>
+
+    <div class="bg-white p-6 rounded-lg shadow">
+      <h3 class="text-xl font-semibold mb-2">Cyber Security</h3>
+      <p class="text-gray-600">Understand ethical hacking and system protection.</p>
+    </div>
+
+    <div class="bg-white p-6 rounded-lg shadow">
+      <h3 class="text-xl font-semibold mb-2">Data Science</h3>
+      <p class="text-gray-600">Analyze data and gain valuable insights.</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="bg-white py-20 text-center">
+  <h2 class="text-3xl font-bold mb-4">Contact Us</h2>
+  <p class="text-gray-600 mb-6">
+    Have questions? Reach out to us anytime.
+  </p>
+
+  <form class="max-w-md mx-auto space-y-4">
+    <input type="text" placeholder="Your Name" class="w-full p-3 border rounded">
+    <input type="email" placeholder="Your Email" class="w-full p-3 border rounded">
+    <textarea placeholder="Your Message" class="w-full p-3 border rounded"></textarea>
+    <button class="bg-gray-800 text-white px-6 py-3 rounded-md hover:bg-gray-900 w-full">
+      Send Message
+    </button>
+  </form>
+</section>
+
+<!-- JS -->
+<script>
+  const btn = document.getElementById('menu-btn');
+  const menu = document.getElementById('menu');
+
+  btn.addEventListener('click', () => {
+    menu.classList.toggle('hidden');
+  });
+</script>
+
+</body>
+</html>
